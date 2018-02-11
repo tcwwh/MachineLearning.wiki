@@ -1,0 +1,27 @@
+1.MNIST
+
+2.CIFAR-10
+3.CIFAR-100
+4.ImageNet
+5.SVHN:The Street View House Numbers (SVHN) Dataset, http://ufldl.stanford.edu/housenumbers/
+
+
+Iris 
+
+MSCOCO Keypoint:
+
+Posetrack:
+PoseTrack is a new large-scale benchmark for human pose estimation and tracking in video. We provide a publicly available training and validation set as well as an evaluation server for benchmarking on a held-out test set.
+https://posetrack.net/
+
+MPII Human Pose Dataset:http://human-pose.mpi-inf.mpg.de
+
+Adults:http://archive.ics.uci.edu/ml/datasets/Adult
+Wine:http://archive.ics.uci.edu/ml/datasets/Wine
+Car Evaluation:http://archive.ics.uci.edu/ml/datasets/car+evaluation
+
+
+UCF101:来源为YouTube视频，共计101类动作，13320段视频。共有5个大类的动作：1)人-物交互；2)肢体运动；3)人-人交互；4)弹奏乐器；5)运动。数据库主页
+
+HMDB51:来源为YouTube视频，共计51类动作，约7000段视频。数据库主页
+在Actioin Recognition中，实际上还有一类骨架数据库，比如MSR Action 3D，HDM05，SBU Kinect Interaction Dataset等。这些数据库已经提取了每帧视频中人的骨架信息，基于骨架信息判断运动类型。不做详细介绍
