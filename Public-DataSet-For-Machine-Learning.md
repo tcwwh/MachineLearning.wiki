@@ -20,8 +20,10 @@ https://posetrack.net/
 2. Wine:http://archive.ics.uci.edu/ml/datasets/Wine
 3. Car Evaluation:http://archive.ics.uci.edu/ml/datasets/car+evaluation
 
-
+* TIMID, https://catalog.ldc.upenn.edu/ldc93s1
 * UCF101:来源为YouTube视频，共计101类动作，13320段视频。共有5个大类的动作：1)人-物交互；2)肢体运动；3)人-人交互；4)弹奏乐器；5)运动。数据库主页
 
 * HMDB51:来源为YouTube视频，共计51类动作，约7000段视频。数据库主页
 在Actioin Recognition中，实际上还有一类骨架数据库，比如MSR Action 3D，HDM05，SBU Kinect Interaction Dataset等。这些数据库已经提取了每帧视频中人的骨架信息，基于骨架信息判断运动类型。不做详细介绍
+
+* PASCAL VOC2007|VOC2012
